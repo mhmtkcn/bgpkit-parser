@@ -9,6 +9,11 @@
 [![Discord](https://img.shields.io/discord/919618842613927977?label=Discord&style=plastic)](https://discord.gg/XDaAtZsz6b)
 [![codecov](https://codecov.io/gh/bgpkit/bgpkit-parser/graph/badge.svg?token=WGT72575FR)](https://codecov.io/gh/bgpkit/bgpkit-parser)
 
+> **Before deploying this fork.** Use this fork at your own risk. We recommend
+> testing it in a staging environment that mirrors production. Verify parser
+> output against known routing records and check how your application handles
+> malformed input.
+
 {{readme}}
 
 ## License
